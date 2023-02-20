@@ -7,4 +7,5 @@
     1. La liste est paginée, à raison de 5 par pages
     1. Sont retournés les ouvrages dont le titre ou le prénom/nom de l'auteur contient un des mots recherchés
     1. La liste est triée selon le nombre de mots trouvés dans le titre ou le prénom/nom de l'auteur (du plus grand au plus petit)
+1. Un clic sur le titre affiche la liste des exemplaires
 
