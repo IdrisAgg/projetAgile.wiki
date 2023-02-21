@@ -2,7 +2,10 @@
 Il s'agit de développer une mini application pour les bibliothèques d'une ville.
 
 ## Cas d'utilisation
+![cas-utilisation](https://user-images.githubusercontent.com/9960873/220284042-8418b95a-74f2-4d80-9058-992318bbfad4.png)
 
+### Code du diagramme produit avec [plantuml](http://www.plantuml.com/plantuml/)
+<pre>
 @startuml
 Visiteur --> (lister des ouvrages)
 (lister des ouvrages) <.. (lister des ouvrages\npar mots clés): includes
@@ -20,6 +23,7 @@ Bibliothécaire --> (gérer les exemplaires\nd'un ouvrage)
 (gérer les ouvrages) <.. (ajouter un ouvrage): includes
 (gérer les exemplaires\nd'un ouvrage) <.. (ajouter un exemplaire): includes
 @enduml
+</pre>
 
 ## 1ère itération
 1. [Lister les ouvrages par mots clés](ListerParMotsCles)
