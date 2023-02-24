@@ -1,4 +1,4 @@
-# Prolonger un emprunt
+# Prolonger un emprunt (itération 2)
 ## Récit utilisateur
 En tant qu'abonné<br/>
 Je peux prolonger un de mes emprunts<br/>
