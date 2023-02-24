@@ -2,7 +2,7 @@
 Il s'agit de développer une mini application pour les bibliothèques d'une ville.
 
 ## Cas d'utilisation
-![cas-utilisation](https://user-images.githubusercontent.com/9960873/220284042-8418b95a-74f2-4d80-9058-992318bbfad4.png)
+![cas-utilisation-i2](https://user-images.githubusercontent.com/9960873/221152348-a7c212ee-d822-4ecf-b8b5-090fa141c966.png)
 
 ### Code du diagramme produit avec [plantuml](http://www.plantuml.com/plantuml/)
 <pre>
@@ -16,6 +16,7 @@ Visiteur <|-- Abonné
 Abonné --> (gérer mes emprunts)
 (gérer mes emprunts) <.. (lister mes emprunts): includes
 (gérer mes emprunts) <.. (prolonger un emprunt): includes
+Abonné --> (réserver un ouvrage)
 
 Visiteur <|-- Bibliothécaire
 Bibliothécaire --> (gérer les ouvrages)
